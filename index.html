@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harvard Medical School – Candidate Recognition</title>
+
+<style>
+/* RESET & BASE */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #1f1f1f;
+    background-color: #ffffff;
+}
+
+/* WATERMARK */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("harvard logo.png");
+    background-repeat: repeat;
+    background-size: 180px;
+    opacity: 0.03;
+    z-index: -1;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 720px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #A51C30;
+    padding-bottom: 10px;
+}
+header img {
+    width: 200px;
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}
+header h1 {
+    color: #A51C30;
+    font-size: 26px;
+    margin-top: 10px;
+}
+header p {
+    font-size: 14px;
+    color: #333;
+}
+
+/* CONGRATULATIONS SECTION */
+.congrats {
+    background-color: #f9f9f9;
+    border-left: 6px solid #A51C30;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+.congrats img {
+    width: 160px;
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+.congrats h2 {
+    color: #A51C30;
+    font-size: 22px;
+    margin: 15px 0 10px 0;
+}
+.congrats p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+/* SECTIONS */
+.section {
+    margin-top: 30px;
+}
+.section h2 {
+    color: #A51C30;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* TABLE STYLING */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #bbbbbb;
+    padding: 10px;
+    vertical-align: top;
+    font-size: 13px;
+}
+th {
+    background-color: #8C1D18;  /* Dark Harvard Crimson */
+    color: #ffffff;              /* White text */
+    font-weight: bold;
+    text-align: left;
+}
+td.center {
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 50px;
+    padding: 15px 0;
+    background-color: #000;
+    color: #fff;
+}
+footer p {
+    margin: 5px 0;
+}
+
+/* MOBILE ADJUSTMENTS */
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    header h1 { font-size: 22px; }
+    .congrats h2 { font-size: 20px; }
+    .congrats img { width: 130px; }
+    table th, table td { font-size: 12px; padding: 6px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<img src="harvard logo.png" alt="Harvard Medical School Logo">
+<h1>Harvard Medical School</h1>
+<p>International Student Recognition & Guidance</p>
+</header>
+
+<section class="congrats">
+<h2>Congratulations!</h2>
+<p><strong>Ernest Owusu</strong> from <strong>Ghana</strong> has successfully met all academic prerequisites and is now recognized as a qualified candidate for the International Medical Student Qualifying Examination.</p>
+<p><strong>Final GPA: 3.87</strong></p>
+<img src="PaASSPORT PICTURE.jpeg" alt="Candidate Photograph">
+</section>
+
+<section class="section">
+<h2>Examination Structure</h2>
+<div class="card">
+<p>The qualification examination validates your foundational medical knowledge and readiness for advanced clinical studies. Each segment lasts 7 hours with structured short breaks.</p>
+
+<table>
+<tr>
+<th>Assessment Area</th>
+<th class="center">Duration</th>
+<th>Scope</th>
+</tr>
+<tr>
+<td>Biomedical Sciences</td>
+<td class="center">7 hours</td>
+<td>Anatomy, Physiology, Biochemistry, Molecular Medicine</td>
+</tr>
+<tr>
+<td>Pathophysiology</td>
+<td class="center">7 hours</td>
+<td>Disease mechanisms, System-based Pathology</td>
+</tr>
+<tr>
+<td>Clinical Disciplines</td>
+<td class="center">7 hours</td>
+<td>Internal Medicine, Surgery, Paediatrics, Obstetrics & Gynaecology, Psychiatry</td>
+</tr>
+<tr>
+<td>Clinical Reasoning</td>
+<td class="center">7 hours</td>
+<td>Case-based problem solving</td>
+</tr>
+</table>
+</div>
+</section>
+
+<section class="section">
+<h2>Registration & Fees</h2>
+<div class="card">
+<p>All candidates must complete official registration and submit a <strong>non-refundable fee of 540 USD</strong>. Examination center details will be communicated after verification of academic documentation and payment confirmation.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Academic Obligations</h2>
+<div class="card">
+<p>Candidates are held to the highest standards of academic honesty, professional conduct, and ethical behaviour. Any misconduct may result in sanctions including removal from eligibility.</p>
+</div>
+</section>
+
+<footer>
+<p>Harvard Medical School | Office of International Examinations</p>
+<p>25 Shattuck Street, Boston, MA 02115 | +1 617‑432‑1000</p>
+<p>© 2026 The President and Fellows of Harvard College</p>
+</footer>
+
+</div>
+
+</body>
+</html>
